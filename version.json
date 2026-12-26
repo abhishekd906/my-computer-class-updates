@@ -1,7 +1,7 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1.0",
-  "apkUrl": "https://github.com/abhishekd906/my-computer-class-updates/releases/download/v1.1.0/MyComputerClass-v1.1.0.apk",
-  "releaseNotes": "- Separate Admin, Teacher, and Student login portals\n- Admin-managed teacher and student permissions\n- PDF & WhatsApp fee receipts\n- Weekly Monday OTA auto-update check",
+  "versionCode": 3,
+  "versionName": "1.2.0",
+  "apkUrl": "https://github.com/abhishekd906/my-computer-class-updates/releases/download/v1.2.0/MyComputerClass-v1.2.0.apk",
+  "releaseNotes": "• Added Dark Mode, Light Mode & System Theme support\n• Quick 1-tap theme toggle on Login, Overview & Student Portal\n• Theme preference selector saved in Center Profile & Security settings",
   "forceUpdate": false
 }
