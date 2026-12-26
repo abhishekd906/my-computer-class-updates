@@ -1,7 +1,7 @@
 {
-    "apkUrl":  "https://github.com/abhishekd906/my-computer-class-updates/releases/download/v1.6.1/MyComputerClass-v1.6.1.apk",
-    "versionCode":  10,
-    "versionName":  "1.6.1",
+    "apkUrl":  "https://github.com/abhishekd906/my-computer-class-updates/releases/download/v1.6.2/MyComputerClass-v1.6.2.apk",
+    "versionCode":  11,
+    "versionName":  "1.6.2",
     "forceUpdate":  false,
-    "releaseNotes":  "• Added Forgot Cloud Password reset \u0026 show/hide toggle in Sync dialog\n• Fixed Cloud Sync email collision deadlock \u0026 wrong-invite-code recovery\n• Added clear validation (Email for Cloud Sync vs admin/roshni for Login) \u0026 Firestore rules error reporting"
+    "releaseNotes":  "• Added Teacher Setup Pass (ATBPASS1) in Share Login Details so teachers on a new phone can activate \u0026 log in immediately\n• Added \u0027First Time on This Phone? Activate Teacher ID\u0027 with 1-tap paste on Teacher Login\n• Added Cloud Sync reminder in Login Management \u0026 trailing-space tolerant password check"
 }
