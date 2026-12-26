@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "1.6.0",
-  "apkUrl": "https://github.com/abhishekd906/my-computer-class-updates/releases/download/v1.6.0/MyComputerClass-v1.6.0.apk",
-  "releaseNotes": "• Automatic Cloud Sync for all records: Teachers & Rights, Center Logo, Student Portal Passwords, Courses, Students/Photos/Docs, Payments, Attendance & Expenses\n• Timestamp conflict protection & automatic foreground sync on app resume or sign-in",
-  "forceUpdate": false
+    "apkUrl":  "https://github.com/abhishekd906/my-computer-class-updates/releases/download/v1.6.1/MyComputerClass-v1.6.1.apk",
+    "versionCode":  10,
+    "versionName":  "1.6.1",
+    "forceUpdate":  false,
+    "releaseNotes":  "• Added Forgot Cloud Password reset \u0026 show/hide toggle in Sync dialog\n• Fixed Cloud Sync email collision deadlock \u0026 wrong-invite-code recovery\n• Added clear validation (Email for Cloud Sync vs admin/roshni for Login) \u0026 Firestore rules error reporting"
 }
