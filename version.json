@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "1.5.2",
-  "apkUrl": "https://github.com/abhishekd906/my-computer-class-updates/releases/download/v1.5.2/MyComputerClass-v1.5.2.apk",
-  "releaseNotes": "• Security Fix: Admin Fingerprint and Quick PIN unlock now strictly require verifying Admin ID & Password first on new or switched sessions\n• Student Login clears prior Admin/Teacher quick-unlock sessions",
+  "versionCode": 9,
+  "versionName": "1.6.0",
+  "apkUrl": "https://github.com/abhishekd906/my-computer-class-updates/releases/download/v1.6.0/MyComputerClass-v1.6.0.apk",
+  "releaseNotes": "• Automatic Cloud Sync for all records: Teachers & Rights, Center Logo, Student Portal Passwords, Courses, Students/Photos/Docs, Payments, Attendance & Expenses\n• Timestamp conflict protection & automatic foreground sync on app resume or sign-in",
   "forceUpdate": false
 }
