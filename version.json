@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2.0",
-  "apkUrl": "https://github.com/abhishekd906/my-computer-class-updates/releases/download/v1.2.0/MyComputerClass-v1.2.0.apk",
-  "releaseNotes": "• Added Dark Mode, Light Mode & System Theme support\n• Quick 1-tap theme toggle on Login, Overview & Student Portal\n• Theme preference selector saved in Center Profile & Security settings",
+  "versionCode": 4,
+  "versionName": "1.3.0",
+  "apkUrl": "https://github.com/abhishekd906/my-computer-class-updates/releases/download/v1.3.0/MyComputerClass-v1.3.0.apk",
+  "releaseNotes": "• Added Father's Name, Mother's Name & Address fields in Enroll and Edit Student\n• Added Student Photo, Aadhar Card & Matric Certificate upload (Image or PDF)\n• Added full document preview, sharing & Student Portal document viewing",
   "forceUpdate": false
 }
