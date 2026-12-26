@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "1.5.1",
-  "apkUrl": "https://github.com/abhishekd906/my-computer-class-updates/releases/download/v1.5.1/MyComputerClass-v1.5.1.apk",
-  "releaseNotes": "• Fixed crash when opening file pickers, camera scan, backup save/restore, and auto-backup folder on Android 17 / S25 (upgraded androidx.fragment to 1.8.6)\n• Improved camera capture reliability across screen rotation",
+  "versionCode": 8,
+  "versionName": "1.5.2",
+  "apkUrl": "https://github.com/abhishekd906/my-computer-class-updates/releases/download/v1.5.2/MyComputerClass-v1.5.2.apk",
+  "releaseNotes": "• Security Fix: Admin Fingerprint and Quick PIN unlock now strictly require verifying Admin ID & Password first on new or switched sessions\n• Student Login clears prior Admin/Teacher quick-unlock sessions",
   "forceUpdate": false
 }
