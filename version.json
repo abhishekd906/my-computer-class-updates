@@ -1,7 +1,7 @@
 {
-    "apkUrl":  "https://github.com/abhishekd906/my-computer-class-updates/releases/download/v1.6.2/MyComputerClass-v1.6.2.apk",
-    "versionCode":  11,
-    "versionName":  "1.6.2",
+    "apkUrl":  "https://github.com/abhishekd906/my-computer-class-updates/releases/download/v1.6.3/MyComputerClass-v1.6.3.apk",
+    "versionCode":  12,
+    "versionName":  "1.6.3",
     "forceUpdate":  false,
-    "releaseNotes":  "• Added Teacher Setup Pass (ATBPASS1) in Share Login Details so teachers on a new phone can activate \u0026 log in immediately\n• Added \u0027First Time on This Phone? Activate Teacher ID\u0027 with 1-tap paste on Teacher Login\n• Added Cloud Sync reminder in Login Management \u0026 trailing-space tolerant password check"
+    "releaseNotes":  "• Added Check Update button \u0026 current version label on the app Login page\n• Includes Teacher Setup Pass (ATBPASS1) new-phone activation \u0026 Cloud Sync fixes"
 }
