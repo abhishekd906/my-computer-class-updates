@@ -1,0 +1,7 @@
+{
+  "versionCode": 2,
+  "versionName": "1.1.0",
+  "apkUrl": "https://github.com/abhishekd906/my-computer-class-updates/releases/download/v1.1.0/MyComputerClass-v1.1.0.apk",
+  "releaseNotes": "- Separate Admin, Teacher, and Student login portals\n- Admin-managed teacher and student permissions\n- PDF & WhatsApp fee receipts\n- Weekly Monday OTA auto-update check",
+  "forceUpdate": false
+}
