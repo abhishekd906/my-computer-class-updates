@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4.0",
-  "apkUrl": "https://github.com/abhishekd906/my-computer-class-updates/releases/download/v1.4.0/MyComputerClass-v1.4.0.apk",
-  "releaseNotes": "• Added Student ID Card PDF & Admission Form PDF export/share\n• Added Camera photo capture for Student Photo, Aadhar Card & Matric Certificate\n• Added Overdue/Due EMI Alerts + 1-tap WhatsApp Fee & Absent Parent Reminders\n• Added Batch Filters & Monthly Attendance Register with CSV Export\n• Added Teacher Salary, Room/Center Rent, Expense Manager & Net Profit on Reports\n• Added Cloud Sync for Student Photos & Documents across teacher phones",
+  "versionCode": 6,
+  "versionName": "1.5.0",
+  "apkUrl": "https://github.com/abhishekd906/my-computer-class-updates/releases/download/v1.5.0/MyComputerClass-v1.5.0.apk",
+  "releaseNotes": "• Added Share App option on Login Screen, Reports & Profile, Center Settings, and Student Portal\n• Share either the latest download link (WhatsApp/SMS) or send the APK file directly (Quick Share/Bluetooth/Offline)",
   "forceUpdate": false
 }
