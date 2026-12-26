@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5.0",
-  "apkUrl": "https://github.com/abhishekd906/my-computer-class-updates/releases/download/v1.5.0/MyComputerClass-v1.5.0.apk",
-  "releaseNotes": "• Added Share App option on Login Screen, Reports & Profile, Center Settings, and Student Portal\n• Share either the latest download link (WhatsApp/SMS) or send the APK file directly (Quick Share/Bluetooth/Offline)",
+  "versionCode": 7,
+  "versionName": "1.5.1",
+  "apkUrl": "https://github.com/abhishekd906/my-computer-class-updates/releases/download/v1.5.1/MyComputerClass-v1.5.1.apk",
+  "releaseNotes": "• Fixed crash when opening file pickers, camera scan, backup save/restore, and auto-backup folder on Android 17 / S25 (upgraded androidx.fragment to 1.8.6)\n• Improved camera capture reliability across screen rotation",
   "forceUpdate": false
 }
