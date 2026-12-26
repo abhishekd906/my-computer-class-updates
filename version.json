@@ -1,7 +1,7 @@
 {
-    "apkUrl":  "https://github.com/abhishekd906/my-computer-class-updates/releases/download/v1.8.0/MyComputerClass-v1.8.0.apk",
-    "versionCode":  14,
-    "versionName":  "1.8.0",
+    "apkUrl":  "https://github.com/abhishekd906/my-computer-class-updates/releases/download/v1.8.1/MyComputerClass-v1.8.1.apk",
+    "versionCode":  15,
+    "versionName":  "1.8.1",
     "forceUpdate":  false,
-    "releaseNotes":  "• Added Zero-Link Cloud Login via Free Cloudflare Worker (no Firebase card needed)\n• Any fresh phone can now log in \u0026 enable Auto-Sync using only ID + Password once Worker URL is configured"
+    "releaseNotes":  "• Built-in Zero-Link Auth Server URL (atb-class-auth.atb-computer-class.workers.dev)\n• Any fresh phone logs in \u0026 enables Auto-Sync with just ID + Password once Firebase secrets are connected"
 }
