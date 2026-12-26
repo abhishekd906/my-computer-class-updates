@@ -1,7 +1,7 @@
 {
-    "apkUrl":  "https://github.com/abhishekd906/my-computer-class-updates/releases/download/v1.7.0/MyComputerClass-v1.7.0.apk",
-    "versionCode":  13,
-    "versionName":  "1.7.0",
+    "apkUrl":  "https://github.com/abhishekd906/my-computer-class-updates/releases/download/v1.8.0/MyComputerClass-v1.8.0.apk",
+    "versionCode":  14,
+    "versionName":  "1.8.0",
     "forceUpdate":  false,
-    "releaseNotes":  "• Added \u0027Link Phone (Code)\u0027 for 1-step device linking without a 2nd email/password\n• Linked devices auto-sync ID/passwords, students, fees \u0026 logo even while logged out on Login screen\n• Added Auto-Sync status badge on Login page \u0026 OFF warning banner on Admin Dashboard"
+    "releaseNotes":  "• Added Zero-Link Cloud Login via Free Cloudflare Worker (no Firebase card needed)\n• Any fresh phone can now log in \u0026 enable Auto-Sync using only ID + Password once Worker URL is configured"
 }
