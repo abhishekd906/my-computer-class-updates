@@ -1,7 +1,7 @@
 {
-    "apkUrl":  "https://github.com/abhishekd906/my-computer-class-updates/releases/download/v1.8.1/MyComputerClass-v1.8.1.apk",
-    "versionCode":  15,
-    "versionName":  "1.8.1",
+    "apkUrl":  "https://github.com/abhishekd906/my-computer-class-updates/releases/download/v1.9.0/MyComputerClass-v1.9.0.apk",
+    "versionCode":  16,
+    "versionName":  "1.9.0",
     "forceUpdate":  false,
-    "releaseNotes":  "• Built-in Zero-Link Auth Server URL (atb-class-auth.atb-computer-class.workers.dev)\n• Any fresh phone logs in \u0026 enables Auto-Sync with just ID + Password once Firebase secrets are connected"
+    "releaseNotes":  "• Added Change Password on Teacher Login screen \u0026 Change My Password in Reports (Teacher/Admin only, not Student)\n• Syncs updated password cleanly across Admin Cloud Sync \u0026 Cloudflare Worker"
 }
