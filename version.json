@@ -1,7 +1,7 @@
 {
-    "apkUrl":  "https://github.com/abhishekd906/my-computer-class-updates/releases/download/v1.10.0/MyComputerClass-v1.10.0.apk",
-    "versionCode":  17,
-    "versionName":  "1.10.0",
+    "apkUrl":  "https://github.com/abhishekd906/my-computer-class-updates/releases/download/v1.10.1/MyComputerClass-v1.10.1.apk",
+    "versionCode":  18,
+    "versionName":  "1.10.1",
     "forceUpdate":  false,
-    "releaseNotes":  "• Admin \u0027Login As\u0027 any active Teacher directly without ID/password (with 1-tap Back to Admin)\n• Admin Activity Logs tracking who made student, fee, attendance, course, expense, login \u0026 settings changes\n• Includes CSV export \u0026 Cloud Sync for activity logs"
+    "releaseNotes":  "• Fixed dashboard top header so Center Name and stats show clearly without cutoff\n• Clean 2-row header with Sync status and quick dark/light \u0026 lock controls"
 }
