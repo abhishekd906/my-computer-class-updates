@@ -1,7 +1,7 @@
 {
-    "apkUrl":  "https://github.com/abhishekd906/my-computer-class-updates/releases/download/v1.9.0/MyComputerClass-v1.9.0.apk",
-    "versionCode":  16,
-    "versionName":  "1.9.0",
+    "apkUrl":  "https://github.com/abhishekd906/my-computer-class-updates/releases/download/v1.10.0/MyComputerClass-v1.10.0.apk",
+    "versionCode":  17,
+    "versionName":  "1.10.0",
     "forceUpdate":  false,
-    "releaseNotes":  "• Added Change Password on Teacher Login screen \u0026 Change My Password in Reports (Teacher/Admin only, not Student)\n• Syncs updated password cleanly across Admin Cloud Sync \u0026 Cloudflare Worker"
+    "releaseNotes":  "• Admin \u0027Login As\u0027 any active Teacher directly without ID/password (with 1-tap Back to Admin)\n• Admin Activity Logs tracking who made student, fee, attendance, course, expense, login \u0026 settings changes\n• Includes CSV export \u0026 Cloud Sync for activity logs"
 }
